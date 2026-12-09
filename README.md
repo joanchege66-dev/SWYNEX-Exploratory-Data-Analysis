@@ -179,11 +179,11 @@ These visualizations provide a comparative overview of workforce reductions acro
 
 ### Dashboard Preview
 
-![Global Layoffs Exploratory Data Analysis Dashboard](16_Excel_EDA_Dashboard.png)
+![Global Layoffs Exploratory Data Analysis Dashboard](Excel_EDA_Dashboard.png.png)
 
 ### PivotTable Analysis
 
-![Excel PivotTable Analysis](15_Excel_Pivot_Tables.png)
+![Excel PivotTable Analysis](Excel_Pivot_Tables.png.png)
 
 ## 11. Key Findings and Insights
 
@@ -297,8 +297,8 @@ Based on the findings:
 | SQL EDA script (.sql) | SQL queries used for exploratory and statistical analysis |
 | Global_Layoffs_EDA.xlsx | Excel workbook containing data, PivotTables, charts and dashboard |
 | SQL analysis screenshots | Supporting evidence of SQL queries and analytical results |
-| 15_Excel_Pivot_Tables.png | Excel PivotTable summaries |
-| 16_Excel_EDA_Dashboard.png | Final Excel dashboard |
+|Excel_Pivot_Tables.png.png | Excel PivotTable summaries |
+| Excel_EDA_Dashboard.png.png | Final Excel dashboard |
 | README.md | Project documentation and analytical insights |
 
 ## 15. Reproducing the Analysis
